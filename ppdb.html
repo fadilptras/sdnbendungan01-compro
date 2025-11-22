@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PPDB SDN Bendungan 01</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f6fbff;
+      }
+      .ppdb-hero-bg {
+        background: linear-gradient(
+            rgba(2, 62, 138, 0.85),
+            rgba(2, 62, 138, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80");
+        background-size: cover;
+        background-position: center;
+        min-height: 120px;
+        display: flex;
+        align-items: center;
+      }
+      @media (min-width: 640px) {
+        .ppdb-hero-bg {
+          min-height: 180px;
+        }
+      }
+      @media (min-width: 1024px) {
+        .ppdb-hero-bg {
+          min-height: 220px;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#f6fbff]">
+    <!-- Navbar (sama seperti profil.html) -->
+    <nav
+      id="navbar"
+      class="navbar fixed top-0 left-0 w-full text-white z-50 h-[80px] flex items-center"
+    >
+      <div
+        class="container mx-auto px-6 flex justify-between items-center h-full"
+      >
+        <!-- Logo -->
+        <div class="flex items-center space-x-3">
+          <img
+            src="asset/logo.png"
+            alt="Logo SDN Bendungan 01"
+            class="h-16 w-16 p-1"
+          />
+          <div>
+            <span class="block text-lg font-bold text-yellow-300 tracking-wide"
+              >SDN BENDUNGAN 01</span
+            >
+            <span class="block text-xs text-white"
+              >Sekolah Dasar Negeri Unggulan</span
+            >
+          </div>
+        </div>
+        <!-- Menu -->
+        <div class="hidden md:flex space-x-8 font-medium text-base">
+          <a href="index.php" class="hover:text-yellow-300">Beranda</a>
+          <a href="profil.html" class="hover:text-yellow-300">Profil</a>
+          <a href="berita.php" class="hover:text-yellow-300"
+            >Berita & Kegiatan</a
+          >
+          <a
+            href="ppdb.html"
+            class="text-yellow-300 border-b-2 border-yellow-300 pb-1"
+            >PPDB</a
+          >
+          <a href="#" class="hover:text-yellow-300">Galeri</a>
+          <a href="#footer" class="hover:text-yellow-300">Kontak</a>
+        </div>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-7 w-7 text-white"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="md:hidden hidden bg-[#223333] px-6 py-4 absolute top-[80px] left-0 w-full z-40"
+      >
+        <a
+          href="index.php"
+          class="block py-2 text-yellow-300 border-b border-gray-600"
+          >Beranda</a
+        >
+        <a href="profil.html" class="block py-2 border-b border-gray-600"
+          >Profil</a
+        >
+        <a href="berita.php" class="block py-2 border-b border-gray-600"
+          >Berita & Kegiatan</a
+        >
+        <a
+          href="ppdb.html"
+          class="block py-2 border-b border-gray-600 text-yellow-300"
+          >PPDB</a
+        >
+        <a href="#" class="block py-2 border-b border-gray-600">Galeri</a>
+        <a href="#" class="block py-2">Kontak</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section (seperti section header profil.html) -->
+    <div id="header-section" class="ppdb-hero-bg py-4">
+      <div class="container mx-auto px-4 pl-0 sm:pl-16">
+        <div class="max-w-xl bg-transparent p-0">
+          <h1 class="text-3xl font-bold text-yellow-300 mt-8 mb-2">
+            PPDB SDN Bendungan 01
+          </h1>
+          <p class="mt-2 text-white text-base">
+            Informasi Penerimaan Peserta Didik Baru Tahun 2026
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 sm:px-6 md:px-16 py-12">
+      <div
+        class="max-w-xl mx-auto bg-white rounded-xl shadow-lg border border-[#e0f7fa] p-8 text-center"
+      >
+        <h2 class="text-xl md:text-2xl font-bold text-[#0077b6] mb-4">
+          Jadwal PPDB 2026 Belum Mulai
+        </h2>
+        <p class="text-base text-gray-700 mb-6">
+          Mohon tunggu informasi selanjutnya terkait jadwal dan mekanisme PPDB
+          SDN Bendungan 01 tahun 2026.
+        </p>
+        <div class="bg-[#e0f7fa] rounded-lg p-4 border border-[#0077b6] mb-4">
+          <span class="text-[#0077b6] font-semibold"
+            >Informasi PPDB lainnya bisa di cek di</span
+          >
+          <a
+            href="https://spmb.bogorkab.go.id"
+            target="_blank"
+            class="text-[#0077b6] underline font-bold ml-1"
+            >spmb.bogorkab.go.id</a
+          >
+        </div>
+        <img
+          src="asset/logo.png"
+          alt="Logo SDN Bendungan 01"
+          class="mx-auto mt-4 h-20 w-20 rounded-full border-4 border-[#0077b6] bg-white"
+        />
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-[#e0f7fa] pt-8 sm:pt-10 pb-0 relative">
+      <div class="container mx-auto px-4 sm:px-6 md:px-16">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 pb-6 sm:pb-8"
+        >
+          <div>
+            <div class="flex items-center mb-3">
+              <img src="asset/logo.png" class="h-8 w-8 text-[#0077b6] mr-2" />
+              <span class="font-bold text-lg text-[#023e8a]"
+                >SDN BENDUNGAN 01</span
+              >
+            </div>
+            <p class="text-gray-700 mt-2 text-sm">
+              Menjadi sekolah dasar unggulan yang berkarakter, berprestasi, dan
+              berwawasan global.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-[#023e8a] mb-3">Tautan Cepat</h3>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="profil.html" class="hover:text-[#0077b6]">Profil</a>
+              </li>
+              <li>
+                <a href="berita.php" class="hover:text-[#0077b6]">Berita & Kegiatan</a>
+              </li>
+              <li><a href="ppdb.html" class="hover:text-[#0077b6]">PPDB</a></li>
+              <li><a href="#" class="hover:text-[#0077b6]">Galeri</a></li>
+              <li><a href="#" class="hover:text-[#0077b6]">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold text-[#023e8a] mb-3">Hubungi Kami</h3>
+            <ul class="space-y-2 text-sm">
+              <li class="flex items-center gap-2">
+                <svg
+                  class="w-5 h-5 text-[#0077b6]"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M3 5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2h2.09a2 2 0 012 1.72c.13.81.42 1.6.87 2.29a2 2 0 01-.45 2.11l-.94.94a16 16 0 006.29 6.29l.94-.94a2 2 0 012.11-.45c.69.45 1.48.74 2.29.87A2 2 0 0122 16.92z"
+                  />
+                </svg>
+                (0251) - 8324567
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="w-5 h-5 text-[#0077b6]"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M16 12v1a4 4 0 01-8 0v-1" />
+                  <path d="M12 16v2m0 0h-2m2 0h2" />
+                </svg>
+                info@sdnbendungan01.sch.id
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  class="w-5 h-5 text-[#0077b6]"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M22 16.92V19a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2h2.09a2 2 0 012 1.72c.13.81.42 1.6.87 2.29a2 2 0 01-.45 2.11l-.94.94a16 16 0 006.29 6.29l.94-.94a2 2 0 012.11-.45c.69.45 1.48.74 2.29.87A2 2 0 0122 16.92z"
+                  />
+                </svg>
+                0812 3456 7890
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold text-[#023e8a] mb-3">Follow Us</h3>
+            <div class="flex items-center gap-4 mt-2">
+              <a
+                href="https://www.instagram.com/bendungan_sd"
+                target="_blank"
+                class="flex items-center gap-1 text-gray-700 hover:text-[#0077b6]"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                </svg>
+                Instagram
+              </a>
+              <a
+                href="#"
+                class="flex items-center gap-1 text-gray-700 hover:text-[#0077b6]"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    fill="#0077b6"
+                  />
+                  <path
+                    d="M7 8h3v8H7V8zm4 0h3v2h-3V8zm0 3h3v5h-3v-5z"
+                    fill="#fff"
+                  />
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-[#023e8a] py-3 sm:py-4 mt-0">
+        <div
+          class="container mx-auto px-4 sm:px-6 md:px-16 flex items-center justify-center text-white text-xs sm:text-sm"
+        >
+          <span
+            >Hak cipta © 2025 SDN Bendungan 01. Seluruh hak cipta dilindungi
+            undang-undang.</span
+          >
+        </div>
+      </div>
+    </footer>
+    
+    <script>
+      // Mobile menu toggle
+      document.getElementById("mobile-menu-button").onclick = function () {
+        document.getElementById("mobile-menu").classList.toggle("hidden");
+      };
+      // Navbar transparan & scroll effect (efek berubah setelah melewati section header seperti profil)
+      const navbar = document.getElementById("navbar");
+      const headerSection = document.getElementById("header-section");
+      const headerHeight = headerSection.offsetHeight;
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > headerHeight - 60) {
+          navbar.classList.add("navbar-scrolled");
+        } else {
+          navbar.classList.remove("navbar-scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>
